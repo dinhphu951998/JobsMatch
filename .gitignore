@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+tech_stack/technology_normalized.csv
+soft_skills/action_words_enriched.csv
+soft_skills/action_word_to_soft_skill_mapping.csv
+it_jobs_normalized.csv
+it_jobs.csv
+test_resumes.csv
+resume/it_resumes.csv
+resume/it_resumes_normalized.csv

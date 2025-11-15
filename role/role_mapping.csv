@@ -1,0 +1,259 @@
+role,role_category
+c level,leadership & strategy
+manager,leadership & strategy
+vice president,leadership & strategy
+director,leadership & strategy
+chief technology officer (cto),leadership & strategy
+chief information officer (cio),leadership & strategy
+chief digital officer (cdo),leadership & strategy
+chief data officer (cdo),leadership & strategy
+group manager,leadership & strategy
+software developer,core software development & architecture
+backend developer,core software development & architecture
+frontend developer,core software development & architecture
+fullstack developer,core software development & architecture
+mobile application developer,core software development & architecture
+banking & financial systems developer,core software development & architecture
+desktop application developer,core software development & architecture
+erp developer,core software development & architecture
+enterprise application developer,core software development & architecture
+integration & legacy systems developer,core software development & architecture
+rpa engineer,core software development & architecture
+low code no code developer,core software development & architecture
+enterprise architect,core software development & architecture
+software technical architect,core software development & architecture
+solution architect,core software development & architecture
+front-end architect,core software development & architecture
+back-end architect,core software development & architecture
+full stack architect,core software development & architecture
+saas developer,core software development & architecture
+api developer,core software development & architecture
+data analyst,data & ai engineering
+data scientist,data & ai engineering
+ai engineer,data & ai engineering
+machine learning engineer,data & ai engineering
+data engineer,data & ai engineering
+mlops engineer,data & ai engineering
+bi analyst,data & ai engineering
+data visualization specialist,data & ai engineering
+data architect,data & ai engineering
+ai architect,data & ai engineering
+database administrator,data & ai engineering
+analytics engineer,data & ai engineering
+bi developer,data & ai engineering
+big data engineer,data & ai engineering
+dataops,data & ai engineering
+database engineer,data & ai engineering
+ai researcher,data & ai engineering
+computer vision engineer,data & ai engineering
+data governance specialist,data & ai engineering
+data steward,data & ai engineering
+data quality analyst,data & ai engineering
+prompt engineer,data & ai engineering
+applied scientist,data & ai engineering
+machine learning scientist,data & ai engineering
+data ethicist,data & ai engineering
+big data architect,data & ai engineering
+cloud engineer,cloud & infrastructure
+network engineer,cloud & infrastructure
+sysops engineer,cloud & infrastructure
+systems engineer,cloud & infrastructure
+administrator,cloud & infrastructure
+devops engineer,cloud & infrastructure
+release manager,cloud & infrastructure
+site reliability engineer (sre),cloud & infrastructure
+field support,cloud & infrastructure
+it administrator,cloud & infrastructure
+it helpdesk,cloud & infrastructure
+it support,cloud & infrastructure
+technical customer support,cloud & infrastructure
+kubernetes administrator,cloud & infrastructure
+cloud security engineer,cloud & infrastructure
+network architect,cloud & infrastructure
+finops engineer,cloud & infrastructure
+site reliability manager,cloud & infrastructure
+application security engineer,cybersecurity & grc
+devsecops engineer,cybersecurity & grc
+security consultant,cybersecurity & grc
+security engineer,cybersecurity & grc
+security tester,cybersecurity & grc
+penetration tester,cybersecurity & grc
+compliance officer,cybersecurity & grc
+analyst,cybersecurity & grc
+grc specialist,cybersecurity & grc
+it auditor,cybersecurity & grc
+it risk manager,cybersecurity & grc
+chief information security officer (ciso),cybersecurity & grc
+threat hunter,cybersecurity & grc
+incident responder,cybersecurity & grc
+forensics analyst,cybersecurity & grc
+security architect,cybersecurity & grc
+product manager,product & project management
+product owner,product & project management
+product analyst,product & project management
+program manager,product & project management
+pmo,product & project management
+project manager,product & project management
+scrum master,product & project management
+agile coach,product & project management
+business analyst,product & project management
+technical writer,product & project management
+bridge system engineer,product & project management
+technical program manager (tpm),product & project management
+chief product officer (cpo),product & project management
+agile project manager,product & project management
+delivery manager,product & project management
+automation tester,quality assurance & testing
+manual tester,quality assurance & testing
+performance tester,quality assurance & testing
+load tester,quality assurance & testing
+process quality assurance,quality assurance & testing
+software engineer in test,quality assurance & testing
+test coordinator,quality assurance & testing
+qaqc coordinator,quality assurance & testing
+accessibility tester,quality assurance & testing
+usability tester,quality assurance & testing
+chaos engineer,quality assurance & testing
+performance test engineer,quality assurance & testing
+blockchain architect,specialized & emerging tech
+blockchain developer,specialized & emerging tech
+smart contract developer,specialized & emerging tech
+game designer,specialized & emerging tech
+game developer,specialized & emerging tech
+game producer,specialized & emerging tech
+game tester,specialized & emerging tech
+vr ar game developer,specialized & emerging tech
+embedded engineer,specialized & emerging tech
+firmware engineer,specialized & emerging tech
+hardware software integration engineer,specialized & emerging tech
+real time systems engineer,specialized & emerging tech
+edge computing engineer,specialized & emerging tech
+iot application developer,specialized & emerging tech
+robotics software engineer,specialized & emerging tech
+generative ai developer,specialized & emerging tech
+quantum computing engineer,specialized & emerging tech
+digital twin engineer,specialized & emerging tech
+ar/vr content creator,specialized & emerging tech
+iot architect,specialized & emerging tech
+motion designer,consulting & creative/design
+product designer,consulting & creative/design
+ux researcher,consulting & creative/design
+ux ui designer,consulting & creative/design
+visual,consulting & creative/design
+graphic designer,consulting & creative/design
+erp consultant,consulting & creative/design
+enterprise application consultant,consulting & creative/design
+it consultant,consulting & creative/design
+pre sales engineer,consulting & creative/design
+technical account manager,consulting & creative/design
+technical consultant,consulting & creative/design
+it communicator,consulting & creative/design
+infrastructure engineer,cloud & infrastructure
+release engineer,cloud & infrastructure
+platform engineer,cloud & infrastructure
+sre,cloud & infrastructure
+reliability engineer,cloud & infrastructure
+infrastructure automation specialist,cloud & infrastructure
+production engineer,cloud & infrastructure
+site reliability engineer,cloud & infrastructure
+cloud architect,cloud & infrastructure
+aws specialist,cloud & infrastructure
+azure specialist,cloud & infrastructure
+gcp specialist,cloud & infrastructure
+cloud automation engineer,cloud & infrastructure
+cloud consultant,cloud & infrastructure
+network specialist,cloud & infrastructure
+telecom engineer,cloud & infrastructure
+systems administrator,cloud & infrastructure
+network analyst,cloud & infrastructure
+ux/ui designer,consulting & creative/design
+implementation specialist,consulting & creative/design
+interaction designer,consulting & creative/design
+visual designer,consulting & creative/design
+ui specialist,consulting & creative/design
+experience designer,consulting & creative/design
+technical advisor,consulting & creative/design
+solutions consultant,consulting & creative/design
+technology consultant,consulting & creative/design
+technical lead,core software development & architecture
+software engineer,core software development & architecture
+programmer,core software development & architecture
+coder,core software development & architecture
+application developer,core software development & architecture
+generalist developer,core software development & architecture
+full-stack engineer,core software development & architecture
+core engineer,core software development & architecture
+server-side developer,core software development & architecture
+front-end engineer,core software development & architecture
+client-side developer,core software development & architecture
+ui developer,core software development & architecture
+sw eng,core software development & architecture
+principal engineer,core software development & architecture
+domain architect,core software development & architecture
+software architect,core software development & architecture
+ios developer,core software development & architecture
+android developer,core software development & architecture
+mobile engineer,core software development & architecture
+security specialist,cybersecurity & grc
+risk management specialist,cybersecurity & grc
+policy analyst,cybersecurity & grc
+it risk specialist,cybersecurity & grc
+compliance analyst,cybersecurity & grc
+security auditor,cybersecurity & grc
+red team specialist,cybersecurity & grc
+pen tester,cybersecurity & grc
+infosec analyst,cybersecurity & grc
+cyber analyst,cybersecurity & grc
+ethical hacker,cybersecurity & grc
+threat analyst,cybersecurity & grc
+cybersecurity analyst,cybersecurity & grc
+reporting analyst,data & ai engineering
+quantitative analyst (quant),data & ai engineering
+research scientist,data & ai engineering
+data miner,data & ai engineering
+statistical modeler,data & ai engineering
+etl developer,data & ai engineering
+data warehouse specialist,data & ai engineering
+informatics engineer,data & ai engineering
+data pipeline engineer,data & ai engineering
+ml practitioner,data & ai engineering
+bi specialist,data & ai engineering
+business intelligence analyst,data & ai engineering
+ai specialist,data & ai engineering
+data science engineer,data & ai engineering
+algorithm engineer,data & ai engineering
+data specialist,data & ai engineering
+cxo,leadership & strategy
+chief officer,leadership & strategy
+executive,leadership & strategy
+team lead,leadership & strategy
+head of department,leadership & strategy
+principal,leadership & strategy
+vp,leadership & strategy
+department head,leadership & strategy
+line manager,leadership & strategy
+digital product lead,product & project management
+product strategist,product & project management
+product specialist,product & project management
+program coordinator,product & project management
+technical program manager,product & project management
+system analyst,product & project management
+ba,product & project management
+functional consultant,product & project management
+requirements engineer,product & project management
+project lead,product & project management
+qa engineer,quality assurance & testing
+test developer,quality assurance & testing
+test automation engineer,quality assurance & testing
+quality assurance analyst,quality assurance & testing
+functional tester,quality assurance & testing
+quality specialist,quality assurance & testing
+qa analyst,quality assurance & testing
+software engineer in test (sdet),quality assurance & testing
+iot developer,specialized & emerging tech
+robotics programmer,specialized & emerging tech
+crypto developer,specialized & emerging tech
+web3 developer,specialized & emerging tech
+smart contract engineer,specialized & emerging tech
+microcontroller engineer,specialized & emerging tech
+dapp developer,specialized & emerging tech

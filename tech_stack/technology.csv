@@ -1,0 +1,679 @@
+name,label
+javascript,language
+html/css,language
+python,language
+sql,language
+typescript,language
+bash/shell (all shells),language
+java,language
+c#,language
+c++,language
+c,language
+php,language
+powershell,language
+go,language
+rust,language
+kotlin,language
+lua,language
+dart,language
+assembly,language
+ruby,language
+swift,language
+r,language
+visual basic,language
+matlab,language
+vba,language
+groovy,language
+scala,language
+perl,language
+gdscript,language
+objective-c,language
+elixir,language
+haskell,language
+delphi,language
+micropython,language
+lisp,language
+clojure,language
+julia,language
+zig,language
+fortran,language
+solidity,language
+ada,language
+erlang,language
+f#,language
+apex,language
+prolog,language
+ocaml,language
+cobol,language
+crystal,language
+nim,language
+zephyr,language
+postgresql,database
+mysql,database
+sqlite,database
+microsoft sql server,database
+mongodb,database
+redis,database
+mariadb,database
+elasticsearch,database
+oracle,database
+dynamodb,database
+firebase realtime,database
+cloud firestore,database
+bigquery,database
+microsoft access,database
+supabase,database
+h2,database
+cosmos db,database
+snowflake,database
+influxdb,database
+cassandra,database
+databricks sql,database
+neo4j,database
+ibm db2,database
+clickhouse,database
+solr,database
+duckdb,database
+firebird,database
+couch db,database
+cockroachdb,database
+couchbase,database
+presto,database
+datomic,database
+eventstoredb,database
+ravendb,database
+tidb,database
+amazon web services (aws),platform
+microsoft azure,platform
+google cloud,platform
+cloudflare,platform
+firebase,platform
+vercel,platform
+digital ocean,platform
+heroku,platform
+netlify,platform
+vmware,platform
+hetzner,platform
+supabase,platform
+"linode, now akamai",platform
+ovh,platform
+managed hosting,platform
+oracle cloud infrastructure (oci),platform
+render,platform
+fly.io,platform
+openshift,platform
+databricks,platform
+pythonanywhere,platform
+vultr,platform
+openstack,platform
+alibaba cloud,platform
+ibm cloud or watson,platform
+scaleway,platform
+colocation,platform
+node.js,webframe
+react,webframe
+jquery,webframe
+next.js,webframe
+express,webframe
+angular,webframe
+asp.net core,webframe
+vue.js,webframe
+asp.net,webframe
+flask,webframe
+spring boot,webframe
+django,webframe
+wordpress,webframe
+fastapi,webframe
+laravel,webframe
+angularjs,webframe
+svelte,webframe
+nestjs,webframe
+blazor,webframe
+ruby on rails,webframe
+nuxt.js,webframe
+htmx,webframe
+symfony,webframe
+astro,webframe
+fastify,webframe
+deno,webframe
+phoenix,webframe
+drupal,webframe
+strapi,webframe
+codeigniter,webframe
+gatsby,webframe
+remix,webframe
+solid.js,webframe
+yii 2,webframe
+play framework,webframe
+elm,webframe
+raspberry pi,embedded
+arduino,embedded
+gnu gcc,embedded
+cargo,embedded
+msvc,embedded
+ninja,embedded
+platformio,embedded
+meson,embedded
+catch2,embedded
+cppunit,embedded
+boost.test,embedded
+doctest,embedded
+scons,embedded
+zmk,embedded
+micronaut,embedded
+build2,embedded
+cute,embedded
+.net,misctech
+dotnet,misctech
+numpy,misctech
+pandas,misctech
+spring framework,misctech
+rabbitmq,misctech
+scikit-learn,misctech
+torch/pytorch,misctech
+tensorflow,misctech
+apache kafka,misctech
+flutter,misctech
+opencv,misctech
+react native,misctech
+qt,misctech
+opengl,misctech
+electron,misctech
+cuda,misctech
+hugging face transformers,misctech
+apache spark,misctech
+swiftui,misctech
+keras,misctech
+maui,misctech
+ruff,misctech
+xamarin,misctech
+gtk,misctech
+ionic,misctech
+tauri,misctech
+hadoop,misctech
+cordova,misctech
+directx,misctech
+capacitor,misctech
+opencl,misctech
+tidyverse,misctech
+roslyn,misctech
+quarkus,misctech
+ktor,misctech
+mlflow,misctech
+jax,misctech
+mfc,misctech
+docker,toolstech
+npm,toolstech
+pip,toolstech
+homebrew,toolstech
+vite,toolstech
+kubernetes,toolstech
+yarn,toolstech
+webpack,toolstech
+nuget,toolstech
+maven,toolstech
+visual studio,toolstech
+gradle,toolstech
+msbuild,toolstech
+terraform,toolstech
+apt,toolstech
+pnpm,toolstech
+composer,toolstech
+chocolatey,toolstech
+ansible,toolstech
+pacman,toolstech
+unity 3d,toolstech
+podman,toolstech
+godot,toolstech
+ninja,toolstech
+bun,toolstech
+google test,toolstech
+unreal engine,toolstech
+ant,toolstech
+nix,toolstech
+dagger,toolstech
+puppet,toolstech
+pulumi,toolstech
+chef,toolstech
+visual studio code,newcollabtools
+visual studio,newcollabtools
+intellij idea,newcollabtools
+notepad++,newcollabtools
+vim,newcollabtools
+android studio,newcollabtools
+pycharm,newcollabtools
+jupyter notebook/jupyterlab,newcollabtools
+neovim,newcollabtools
+sublime text,newcollabtools
+eclipse,newcollabtools
+xcode,newcollabtools
+nano,newcollabtools
+webstorm,newcollabtools
+phpstorm,newcollabtools
+rider,newcollabtools
+datagrip,newcollabtools
+vscodium,newcollabtools
+ipython,newcollabtools
+clion,newcollabtools
+emacs,newcollabtools
+goland,newcollabtools
+netbeans,newcollabtools
+rstudio,newcollabtools
+qt creator,newcollabtools
+codeblocks,newcollabtools
+kate,newcollabtools
+fleet,newcollabtools
+helix,newcollabtools
+spyder,newcollabtools
+rubymine,newcollabtools
+geany,newcollabtools
+"rad studio (delphi, c++ builder)",newcollabtools
+bbedit,newcollabtools
+spacemacs,newcollabtools
+jira,officestackasync
+confluence,officestackasync
+markdown file,officestackasync
+trello,officestackasync
+notion,officestackasync
+github discussions,officestackasync
+azure devops,officestackasync
+miro,officestackasync
+obsidian,officestackasync
+wikis,officestackasync
+asana,officestackasync
+clickup,officestackasync
+doxygen,officestackasync
+lucid,officestackasync
+redmine,officestackasync
+linear,officestackasync
+microsoft planner,officestackasync
+stack overflow for teams,officestackasync
+monday.com,officestackasync
+youtrack,officestackasync
+airtable,officestackasync
+basecamp,officestackasync
+microsoft lists,officestackasync
+smartsheet,officestackasync
+shortcut,officestackasync
+microsoft teams,officestacksync
+slack,officestacksync
+zoom,officestacksync
+discord,officestacksync
+google meet,officestacksync
+whatsapp,officestacksync
+telegram,officestacksync
+skype,officestacksync
+signal,officestacksync
+google chat,officestacksync
+cisco webex teams,officestacksync
+mattermost,officestacksync
+matrix,officestacksync
+jitsi,officestacksync
+irc,officestacksync
+rocketchat,officestacksync
+zulip,officestacksync
+ringcentral,officestacksync
+symphony,officestacksync
+wire,officestacksync
+wickr,officestacksync
+unify circuit,officestacksync
+coolfire core,officestacksync
+windows,opsys
+macos,opsys
+ubuntu,opsys
+android,opsys
+windows subsystem for linux,opsys
+wsl,opsys
+ios,opsys
+debian,opsys
+other linux-based,opsys
+arch,opsys
+ipados,opsys
+red hat,opsys
+fedora,opsys
+chromeos,opsys
+cygwin,opsys
+bsd,opsys
+aix,opsys
+solaris,opsys
+haiku,opsys
+3ds max,generalskills
+abap,generalskills
+adobe,generalskills
+adobe illustrator,generalskills
+adobe photoshop,generalskills
+adobe xd,generalskills
+agile,generalskills
+ai,generalskills
+airtable,generalskills
+algorithms,generalskills
+amazon rds,generalskills
+android,generalskills
+angular,generalskills
+angularjs,generalskills
+ansible,generalskills
+apache airflow,generalskills
+apache httpclient,generalskills
+apache spark,generalskills
+api,generalskills
+appium,generalskills
+application security,generalskills
+asp.net,generalskills
+assembly,generalskills
+automation test,generalskills
+autosar,generalskills
+aws,generalskills
+aws cloudformation,generalskills
+aws lambda,generalskills
+azure,generalskills
+azure cosmos db,generalskills
+bash shell,generalskills
+bigcommerce,generalskills
+big data,generalskills
+black box testing,generalskills
+blazor,generalskills
+blender,generalskills
+blockchain,generalskills
+bootloader,generalskills
+bootstrap,generalskills
+bpmn,generalskills
+brd,generalskills
+bridge engineer,generalskills
+business analysis,generalskills
+business intelligence,generalskills
+c#,generalskills
+c++,generalskills
+cakephp,generalskills
+chinese,generalskills
+ci/cd,generalskills
+cisco,generalskills
+c language,generalskills
+clean architecture,generalskills
+cloud,generalskills
+cloudformation,generalskills
+cloud-native architecture,generalskills
+cloud security,generalskills
+cocos,generalskills
+cocos2d-x,generalskills
+cocos creator,generalskills
+computer vision,generalskills
+container security,generalskills
+crm,generalskills
+cryptocurrency,generalskills
+cryptography,generalskills
+css,generalskills
+css 3,generalskills
+cucumber,generalskills
+cybersecurity,generalskills
+cypress,generalskills
+dart,generalskills
+data analysis,generalskills
+database,generalskills
+databricks,generalskills
+data cleaning,generalskills
+data-driven,generalskills
+data engineer,generalskills
+data modeling,generalskills
+data quality tools,generalskills
+data science,generalskills
+data warehousing,generalskills
+dba,generalskills
+deep learning,generalskills
+design systems,generalskills
+devops,generalskills
+devsecops,generalskills
+digital tokens,generalskills
+django,generalskills
+dns security,generalskills
+docker,generalskills
+domain-driven design,generalskills
+drupal,generalskills
+ec-cube,generalskills
+edr,generalskills
+elasticsearch,generalskills
+electron,generalskills
+elixir,generalskills
+elk stack,generalskills
+elt,generalskills
+embedded,generalskills
+embedded c,generalskills
+english,generalskills
+enterprise architecture,generalskills
+erp,generalskills
+etl,generalskills
+event-driven architecture,generalskills
+express,generalskills
+expressjs,generalskills
+fastapi,generalskills
+fiber,generalskills
+figma,generalskills
+fiori,generalskills
+firebase,generalskills
+firewall,generalskills
+firmware,generalskills
+flask,generalskills
+flutter,generalskills
+french,generalskills
+frs,generalskills
+fullstack,generalskills
+functional specifications,generalskills
+games,generalskills
+gcp,generalskills
+generative ai,generalskills
+gin,generalskills
+git,generalskills
+github,generalskills
+github actions,generalskills
+gitlab ci,generalskills
+golang,generalskills
+google bigquery,generalskills
+google cloud,generalskills
+google cloud sql,generalskills
+"governance, risk & compliance",generalskills
+grafana,generalskills
+graphql,generalskills
+gsap,generalskills
+hadoop,generalskills
+hdfs,generalskills
+hibernate,generalskills
+hrm / hcm,generalskills
+html,generalskills
+html5,generalskills
+hyperledger fabric,generalskills
+identity & access management,generalskills
+ids/ips,generalskills
+illustrator,generalskills
+incident response,generalskills
+industrial automation,generalskills
+influxdb,generalskills
+information security,generalskills
+integration test,generalskills
+ionic,generalskills
+ios,generalskills
+iot,generalskills
+iso 27001,generalskills
+it communication/translation,generalskills
+it governance,generalskills
+itil foundation,generalskills
+it support,generalskills
+j2ee,generalskills
+japanese,generalskills
+japanese it communication,generalskills
+java,generalskills
+javascript,generalskills
+jenkins,generalskills
+jest,generalskills
+jira,generalskills
+jmeter,generalskills
+joomla,generalskills
+jquery,generalskills
+json,generalskills
+juniper,generalskills
+junit,generalskills
+kafka,generalskills
+katalon,generalskills
+kotlin,generalskills
+kubernetes,generalskills
+labview,generalskills
+laravel,generalskills
+lean project management,generalskills
+linq,generalskills
+linux,generalskills
+live2d,generalskills
+llm,generalskills
+machine learning,generalskills
+magento,generalskills
+market research,generalskills
+matlab,generalskills
+maven,generalskills
+maya,generalskills
+mfc,generalskills
+microservices,generalskills
+microservices architecture,generalskills
+microsoft azure sql database,generalskills
+microsoft dynamics 365,generalskills
+microsoft power apps,generalskills
+microsoft sql server,generalskills
+middleware,generalskills
+mlops,generalskills
+mobile apps,generalskills
+mockups,generalskills
+mongodb,generalskills
+mvc,generalskills
+mvp,generalskills
+mvvm,generalskills
+mysql,generalskills
+nestjs,generalskills
+.net,generalskills
+.net core,generalskills
+networking,generalskills
+nextjs,generalskills
+nginx,generalskills
+nlp,generalskills
+nodejs,generalskills
+nosql,generalskills
+nunit,generalskills
+objective c,generalskills
+ocr,generalskills
+odoo,generalskills
+oop,generalskills
+opencv,generalskills
+opengl,generalskills
+oracle,generalskills
+outsystems,generalskills
+owasp,generalskills
+pci dss,generalskills
+penetration testing,generalskills
+pentest,generalskills
+phoenix,generalskills
+php,generalskills
+playwright,generalskills
+pl/sql,generalskills
+postgresql,generalskills
+postman,generalskills
+power bi,generalskills
+powershell,generalskills
+pqa,generalskills
+presale,generalskills
+product canvas,generalskills
+product design,generalskills
+product metrics,generalskills
+product owner,generalskills
+product roadmap,generalskills
+product strategy,generalskills
+prompt engineering,generalskills
+prototyping,generalskills
+pytest,generalskills
+python,generalskills
+pytorch,generalskills
+qa qc,generalskills
+qt,generalskills
+r,generalskills
+reactjs,generalskills
+react native,generalskills
+realm,generalskills
+redis,generalskills
+redux,generalskills
+responsive design,generalskills
+rest assured,generalskills
+risk assessment / bcp,generalskills
+risk management,generalskills
+robot framework,generalskills
+robotic process automation (rpa),generalskills
+rpa,generalskills
+rtos,generalskills
+ruby,generalskills
+ruby on rails,generalskills
+rust,generalskills
+salesforce,generalskills
+sap,generalskills
+scala,generalskills
+scrum,generalskills
+selenium,generalskills
+servicenow,generalskills
+sharepoint,generalskills
+shopify,generalskills
+siem,generalskills
+simulink,generalskills
+six sigma,generalskills
+sketch,generalskills
+smart contracts,generalskills
+soar,generalskills
+software architecture,generalskills
+solidity,generalskills
+solid principles,generalskills
+solution architecture,generalskills
+spark,generalskills
+spin,generalskills
+spine,generalskills
+splunk,generalskills
+spring,generalskills
+spring boot,generalskills
+sql,generalskills
+sqlite,generalskills
+srs,generalskills
+sso,generalskills
+stakeholder management,generalskills
+statistical analysis,generalskills
+strategy planning,generalskills
+swift,generalskills
+symfony,generalskills
+system admin,generalskills
+system architecture,generalskills
+tableau,generalskills
+tailwind,generalskills
+team management,generalskills
+tensorflow,generalskills
+terraform,generalskills
+tester,generalskills
+testng,generalskills
+threadx,generalskills
+t-sql,generalskills
+typescript,generalskills
+ui-ux,generalskills
+uml,generalskills
+unit test,generalskills
+unity,generalskills
+unix,generalskills
+user journey mapping,generalskills
+user story,generalskills
+vba,generalskills
+vb.net,generalskills
+visual design,generalskills
+vmware,generalskills
+vscode,generalskills
+vuejs,generalskills
+vulnerability management,generalskills
+waterfall,generalskills
+web3.js,generalskills
+web api,generalskills
+windows,generalskills
+windows server,generalskills
+winforms,generalskills
+wireframing,generalskills
+woocommerce,generalskills
+wordpress,generalskills
+wpf,generalskills
+pentaho,generalskills
+ab initio,generalskills
+appian,generalskills
